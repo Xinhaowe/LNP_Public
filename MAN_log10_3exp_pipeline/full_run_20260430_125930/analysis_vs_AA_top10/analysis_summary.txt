@@ -1,0 +1,22 @@
+Analysis: MAN 3-experiment selected formulas vs AA top10 selection
+AA top selection rows: 132
+
+[AA64_plus_MAN] rows=165, unique formula_keys=165
+  overlap with AA: formula_keys=32, tail_pairs=16, heads=2, tail1=8, tail2=2
+  jaccard vs AA: formula=0.1208, tail_pair=0.3200
+[AA_plus_MAN] rows=165, unique formula_keys=165
+  overlap with AA: formula_keys=32, tail_pairs=16, heads=2, tail1=8, tail2=2
+  jaccard vs AA: formula=0.1208, tail_pair=0.3200
+[MAN_only] rows=165, unique formula_keys=165
+  overlap with AA: formula_keys=12, tail_pairs=6, heads=2, tail1=6, tail2=1
+  jaccard vs AA: formula=0.0421, tail_pair=0.1000
+
+AA summary top-list overlap:
+  AA64_plus_MAN: heads=2, tail1=8, tail2=2
+  AA_plus_MAN: heads=2, tail1=8, tail2=2
+  MAN_only: heads=2, tail1=6, tail2=1
+
+Pairwise overlap among MAN experiments:
+  MAN_only vs AA_plus_MAN: formula_key_overlap=45, tail_pair_overlap=9
+  MAN_only vs AA64_plus_MAN: formula_key_overlap=40, tail_pair_overlap=8
+  AA_plus_MAN vs AA64_plus_MAN: formula_key_overlap=100, tail_pair_overlap=20

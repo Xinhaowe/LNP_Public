@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+
+# Experiment outputs and artifacts
+result/
+results/
+models/
+outputs/
+outputs_*/
+logs/
+log/
+catboost_info/
+wandb/
+mlruns/
+checkpoints/
+
+# Common data/artifact formats
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.png
+*.jpg
+*.jpeg
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.npy
+*.npz

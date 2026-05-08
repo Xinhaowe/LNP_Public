@@ -1,0 +1,25 @@
+Comprehensive analysis: MAN top-selection comparison (3 experiments) vs AA top10
+Output folder: /home/haowei/Lipid/New_attempt/log_compare/MAN_log10_3exp_pipeline/full_run_20260430_125930/analysis_vs_AA_top10_comprehensive
+
+Experiment overview:
+- AA64_plus_MAN: best_seed=50, cv_r2=0.7707, selected=165, selected_mean_pred=3.1620
+- AA_plus_MAN: best_seed=50, cv_r2=0.7664, selected=165, selected_mean_pred=3.1168
+- MAN_only: best_seed=50, cv_r2=0.7385, selected=165, selected_mean_pred=4.6092
+
+Overlap with AA top10:
+- AA64_plus_MAN: formula_overlap=32, tail_pair_overlap=16, heads=2, tail1=8, tail2=2
+- AA_plus_MAN: formula_overlap=32, tail_pair_overlap=16, heads=2, tail1=8, tail2=2
+- MAN_only: formula_overlap=12, tail_pair_overlap=6, heads=2, tail1=6, tail2=1
+
+Pairwise overlap among MAN experiments (formula_key / tail_pair):
+- MAN_only vs AA_plus_MAN: 45 / 9 (Jaccard formula=0.158)
+- MAN_only vs AA64_plus_MAN: 40 / 8 (Jaccard formula=0.138)
+- AA_plus_MAN vs AA64_plus_MAN: 100 / 20 (Jaccard formula=0.435)
+
+Rank stability (Spearman on full MAN vLib predictions):
+- MAN_only vs AA_plus_MAN: rho=0.8883 (n=84480)
+- MAN_only vs AA64_plus_MAN: rho=0.8426 (n=84480)
+- AA_plus_MAN vs AA64_plus_MAN: rho=0.9311 (n=84480)
+
+Consensus formulas selected by all 3 experiments: 40
+Unique formulas count: MAN_only=120, AA_plus_MAN=60, AA64_plus_MAN=65

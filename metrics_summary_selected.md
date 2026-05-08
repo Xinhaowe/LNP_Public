@@ -1,0 +1,6 @@
+| experiment | path | cv_r2 | cv_rmse | cv_mae | cv_mse | train_r2 | train_rmse | train_mae | train_mse |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PFN | New_attempt/log_compare/backbone_canonical/result/metrics.json | 0.7896526140380351 | 0.841739138435291 | 0.5135465209791571 | 0.739122496134549 | 0.9876520835000525 | 0.21342087726095627 | 0.1399358686829659 | 0.04554847085083616 |
+| catboost | New_attempt/log_compare/backbone_cat/result_cat_cpu/metrics_cat.json | 0.7322392643693365 | 0.9938332098085932 | 0.6516404513808095 | 0.9877044489184513 | 0.9997421208411639 | 0.030842401129025115 | 0.025739727876092255 | 0.0009512537074036897 |
+| Randomforest | New_attempt/finetune_backbone/results/rf_finetune_metrics.json | 0.6931547262393691 | 1.0638974744040033 | 0.6811886978436615 | 1.1318778360432167 |  |  |  |  |
+| xgboost | New_attempt/finetune_backbone/results/xgboost_finetune_metrics.json | 0.7183923098450645 | 1.0192068031937023 | 0.6282722910164437 | 1.0387825076763262 |  |  |  |  |

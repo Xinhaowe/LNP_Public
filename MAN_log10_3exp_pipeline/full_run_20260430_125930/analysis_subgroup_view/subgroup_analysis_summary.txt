@@ -1,0 +1,29 @@
+Subgroup-level analysis of MAN selected formulas (head/tail perspective)
+Output: /home/haowei/Lipid/New_attempt/log_compare/MAN_log10_3exp_pipeline/full_run_20260430_125930/analysis_subgroup_view
+
+Overview:
+- AA64_plus_MAN: selected=165/70400 (0.0023), unique heads/tail1/tail2 = 5/11/3, mean pred=3.1620
+- AA_plus_MAN: selected=165/70400 (0.0023), unique heads/tail1/tail2 = 5/11/3, mean pred=3.1168
+- MAN_only: selected=165/70400 (0.0023), unique heads/tail1/tail2 = 5/11/3, mean pred=4.6092
+
+Cross-experiment subgroup overlap (Jaccard):
+- MAN_only vs AA_plus_MAN [head_group]: overlap=5, jaccard=1.000
+- MAN_only vs AA_plus_MAN [tail_1]: overlap=9, jaccard=0.692
+- MAN_only vs AA_plus_MAN [tail_2]: overlap=1, jaccard=0.200
+- MAN_only vs AA64_plus_MAN [head_group]: overlap=5, jaccard=1.000
+- MAN_only vs AA64_plus_MAN [tail_1]: overlap=8, jaccard=0.571
+- MAN_only vs AA64_plus_MAN [tail_2]: overlap=1, jaccard=0.200
+- AA_plus_MAN vs AA64_plus_MAN [head_group]: overlap=5, jaccard=1.000
+- AA_plus_MAN vs AA64_plus_MAN [tail_1]: overlap=10, jaccard=0.833
+- AA_plus_MAN vs AA64_plus_MAN [tail_2]: overlap=2, jaccard=0.500
+
+Overlap with AA top subgroup lists (from AA top10 summary):
+- MAN_only heads: 2 matched AA-top subgroups
+- MAN_only tail1: 6 matched AA-top subgroups
+- MAN_only tail2: 1 matched AA-top subgroups
+- AA_plus_MAN heads: 2 matched AA-top subgroups
+- AA_plus_MAN tail1: 8 matched AA-top subgroups
+- AA_plus_MAN tail2: 2 matched AA-top subgroups
+- AA64_plus_MAN heads: 2 matched AA-top subgroups
+- AA64_plus_MAN tail1: 8 matched AA-top subgroups
+- AA64_plus_MAN tail2: 2 matched AA-top subgroups

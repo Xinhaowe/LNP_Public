@@ -1,0 +1,36 @@
+{
+  "input_rows": 70400,
+  "kept_rows": 165,
+  "percent": 0.14,
+  "pred_col": "pred_log10",
+  "top_heads_count": 5,
+  "top_tail1_count": 11,
+  "top_tail2_count": 3,
+  "top_heads": [
+    "NCCCN(CCCN)CCCN",
+    "NCCN(CCN)CCN",
+    "NCCCN1CCN(CCNCCN)CC1",
+    "NCCNCCN1CCN(CCN)CC1",
+    "NCCCN1CCN(CCCN)CC1"
+  ],
+  "top_tail1": [
+    "CCCCC/C=C/C/C=C/CCCCCCCC(=O)OCCCCCCCCCC=O",
+    "CCCCC/C=C/C/C=C/CCCCCCCC(=O)OCCCCCCCC=O",
+    "CCCCC/C=C/C/C=C/CCCCCCCC(=O)OCCCCCC=O",
+    "CCCCC/C=C/C/C=C/CCCCCCCC(=O)OCCCC=O",
+    "CCCCCCCC/C=C/CCCCCCCC(=O)OCCCCCCCC=O",
+    "CCCCCCCC/C=C/CCCCCCCC(=O)OCCCCCCCCCC=O",
+    "CCCCCCCC/C=C/CCCCCCCC(=O)OCCCCCC=O",
+    "CCCCCCCC/C=C/CCCCCCCC(=O)OCCCC=O",
+    "CCCCCCCCCCCCCCCCCC(=O)OCCCCCCCCCC=O",
+    "CCCCCCCCCCCCCCCCC(=O)OCCCCCCCCCC=O",
+    "CCCCCCCCCCCCCCCCCC(=O)OCCCCCCCC=O"
+  ],
+  "top_tail2": [
+    "[C-]#[N+]CCCCCCCC/C=C/CCCCCCCC",
+    "[C-]#[N+]CCCCCCCCCCC#C",
+    "[C-]#[N+]CCCCCCCCCCCC"
+  ],
+  "excluded_heads_count": 0,
+  "excluded_tail2_count": 0
+}
